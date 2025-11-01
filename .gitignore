@@ -1,0 +1,17 @@
+# .gitignore
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# npm dependencies
+node_modules/
+dist/
+
+# --- SECRETS & CREDENTIALS ---
+.env
+posted.json
